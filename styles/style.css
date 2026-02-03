@@ -272,6 +272,12 @@ body{
             .featured-section > *{
                 margin-bottom: 20px;
             }
+            .featured-img{
+                max-width: 600px;
+            }
+            .featured-img img{
+                width: 90%;
+            }
             .primary-btn{
                 padding: 20px 40px;
             }
@@ -293,6 +299,11 @@ body{
             footer{
                 width: 87.3%;
                 margin: 0 auto;
+                padding-left: 20px;
             }
+            .banner-img{
+                background-size: contain;
+            }
+           
         }
             
